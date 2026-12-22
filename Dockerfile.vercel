@@ -1,1 +1,1 @@
-FROM ghcr.io/hiterm/bookshelf-api:2.17.6@sha256:466fdbffe8b72811fdf6f90d87d62a63c349f885f5f5562f7c7a7804e9f06127
+FROM ghcr.io/hiterm/bookshelf-api:2.17.9@sha256:16c99a106f38ccb7e80ca540f4a772b8bd1e43e7a3cda3641d355170a58bf32d
